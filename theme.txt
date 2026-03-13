@@ -1,0 +1,94 @@
+# =================================================================== #
+#  Name: Minimalist ProBlack Edition
+#  Resolution: 1920x1080 (FHD)
+#  Version: 1.0.0
+#  Summary: Clean BigSur-inspired GRUB2 theme with SF Pro typography
+#  License: MIT
+#  Author: https://github.com/lucasoal
+#  Source: https://github.com/lucasoal/grub-problack
+# =================================================================== #
+
+desktop-image: "assets/background/FHD/ProBlack.png"
+
+# Global Text Settings
+title-text: "Minimalist ProBlack Edition"
+title-color: "#ffffff"
+title-font: "SF Mono Regular 14 Regular 14"
+message-font: "SF Mono Regular 14 Regular 14"
+message-color: "#ffffff"
+terminal-font: "SF Mono Regular 14 Regular 14"
+terminal-box: "assets/terminal/terminal_*.png"
+
+# Main Title (Banner)
++ label {
+    text = "Main Title"
+    font = "SF Pro Regular 48 Regular 48"
+    color = "#ffffff"
+    left = 0
+    top = 15%
+    width = 100%
+    height = 60
+    align = "center"
+}
+
+# Subtitle (Instruction)
++ label {
+    text = "Choose System"
+    font = "SF Pro Regular 16 Regular 16"
+    color = "#ffffff"
+    left = 0
+    top = 26%
+    width = 100%
+    height = 40
+    align = "center"
+}
+
+# Boot Menu
++ boot_menu {
+    left = 20%
+    width = 60%
+    top = 32%
+    height = 45%
+    icon_width = 32
+    icon_height = 32
+    item_height = 36
+    item_padding = 2
+    item_icon_space = 10
+    item_spacing = 30
+    menu_pixmap_style = "assets/menu/boot_menu_*.png"
+    item_font = "SF Pro Regular 16 Regular 16"
+    item_color = "#bbbbbb"
+    item_pixmap_style = "assets/menu/item_*.png"
+    selected_item_color = "#ffffff"
+    selected_item_pixmap_style = "assets/menu/select_*.png"
+    scrollbar = true
+    scrollbar_width = 10
+    scrollbar_thumb = "assets/sliders/slider_*.png"
+}
+
+# Progress Bar (Timeout)
++ progress_bar {
+    id = "__timeout__"
+    left = 50%-300
+    top = 92%
+    width = 600
+    height = 18
+    font = "SF Mono Regular 14 Regular 14"
+    text = "@TIMEOUT_NOTIFICATION_LONG@"
+    text_color = "#ffffff"
+    align = "center"
+    bar_style = "assets/sliders/progress_bar_*.png"
+    highlight_style = "assets/sliders/progress_highlight_*.png"
+}
+
+# Keyboard Shortcut / Footer
++ label {
+    left = 0
+    top = 96%
+    width = 100%
+    height = 20
+    align = "center"
+    color = "#ffffff"
+    font = "SF Mono Regular 12 Regular 12"
+    text = "@KEYMAP_SHORT@"
+}
