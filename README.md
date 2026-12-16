@@ -1,8 +1,8 @@
 <div align="center">
 	<picture>
 	<source media="(prefers-color-scheme: dark)" srcset="assets/background/FHD/ProBlack.png">
-	<source media="(prefers-color-scheme: dark)" srcset="assets/background/FHD/ProBlack.png">
-		<img src="assets/background/FHD/ProBlack.png" width="500">
+	<source media="(prefers-color-scheme: dark)" srcset="assets/banner.jpeg">
+		<img src="assets/bannerjpeg" width="500">
 	<!-- <br><br><br> -->
 	<!-- <hr> -->
 <h1>Minimalist ProBlack Edition</h1>
