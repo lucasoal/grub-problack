@@ -1,6 +1,6 @@
 <div align="center">
 	<picture>
-	<source media="(prefers-color-scheme: dark)" srcset="assets/background/FHD/ProBlack.png">
+	<source media="(prefers-color-scheme: dark)" srcset="assets/banner.jpeg">
 	<source media="(prefers-color-scheme: dark)" srcset="assets/banner.jpeg">
 		<img src="assets/bannerjpeg" width="500">
 	<!-- <br><br><br> -->
